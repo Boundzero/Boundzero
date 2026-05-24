@@ -11,7 +11,7 @@ Infrastructure and security professional with an extensive hands-on home lab. I 
 
 ---
 
-## Infrastructure & Self-Hosting
+## Infrastructure & Self-Hosting Projects
 
 ### Home Lab Server
 
@@ -81,7 +81,7 @@ A personal cloud storage appliance built on a Raspberry Pi 5 (16 GB) with a 256 
 
 ---
 
-## Security Research
+## Security Research Projects
 
 > The devices below were built for learning offensive security and were used only against my own network and hardware.
 
@@ -118,7 +118,7 @@ A self-built network reconnaissance and offensive-security research device. It d
 
 ---
 
-## Software Development
+## Software Development Projects
 
 > Developed with the assistance of Claude Code.
 
