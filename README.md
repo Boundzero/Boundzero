@@ -11,6 +11,7 @@ Infrastructure and security professional with an extensive hands-on home lab. I 
 
 Help support my projects the development of my projects!
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B6U7259U1Y)
+
 ---
 
 ## Infrastructure & Self-Hosting Projects
